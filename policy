@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gizlilik Politikası</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+    h1 { text-align: center; }
+    h2 { margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <h1>Gizlilik Politikası</h1>
+
+  <p>Bu uygulama, kullanıcıların kaydettiği tarifleri cihazınızda saklar ve yalnızca internetten veri çekerek tarifleri gösterir.</p>
+
+  <h2>Toplanan Veriler</h2>
+  <ul>
+    <li>Kullanıcıların kaydettiği tarifler (sadece cihazda saklanır)</li>
+    <li>Uygulama tarafından internetten çekilen tarif verileri (sadece gösterim amaçlıdır)</li>
+  </ul>
+
+  <h2>Verilerin Kullanımı</h2>
+  <ul>
+    <li>Kaydedilen tarifler sadece kullanıcıya gösterilir.</li>
+    <li>İnternetten çekilen tarifler, uygulamanın düzgün çalışması için kullanılır.</li>
+  </ul>
+
+  <h2>Veri Paylaşımı</h2>
+  <ul>
+    <li>Kullanıcı verileri üçüncü kişilerle paylaşılmaz ve reklamlarda kullanılmaz.</li>
+    <li>Veriler hiçbir şekilde dış sunuculara gönderilmez.</li>
+  </ul>
+
+  <h2>Güvenlik</h2>
+  <p>Kullanıcı verileri sadece cihazda saklanır ve güvenli şekilde korunur.</p>
+
+  <h2>İletişim</h2>
+  <p>Gizlilik politikası ile ilgili sorularınız için <strong>bambamyazilim@gmail.com</strong> adresinden bizimle iletişime geçebilirsiniz.</p>
+
+</body>
+</html>
